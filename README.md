@@ -8,6 +8,8 @@
   <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop.apk"><strong>Download for Android</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop-Setup.exe"><strong>Download for Windows</strong></a>
+  &nbsp;·&nbsp;
+  <a href="Space-Drop-Guide.pdf"><strong>Guide with pictures (PDF)</strong></a>
 </p>
 
 <p align="center">

@@ -18,7 +18,7 @@
   <img src="images/3-question.jpg" width="180" alt="A preview, and the choice to accept or decline">
 </p>
 
-> **This is a test version (0.9.1).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
+> **This is a test version (0.9.2).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
 
 ## What it does
 

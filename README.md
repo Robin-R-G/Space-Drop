@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop.apk"><strong>Download for Android</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop-Windows.zip"><strong>Download for Windows</strong></a>
+  <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop-Setup.exe"><strong>Download for Windows</strong></a>
 </p>
 
 <p align="center">
@@ -43,9 +43,9 @@ Both devices need Space Drop.
 
 ## Install on Windows
 
-1. Download the zip, right-click it and choose **Extract All**.
-2. Open **Space Drop.exe** in the extracted folder.
-3. Windows does not know this app yet and may show a blue warning. If you want to go on, choose **More info**, then **Run anyway**. If Smart App Control is on, Windows may block it completely; please do not turn that off for Space Drop.
+1. Download **Space-Drop-Setup.exe** and open it. It installs by itself, which can take a few minutes, needs no administrator, and then opens Space Drop. Later you find it in the Start menu.
+2. Windows does not know this app yet and may show a blue warning. If you want to go on, choose **More info**, then **Run anyway**.
+3. If Smart App Control is on, Windows may block the installer. Please do not turn that protection off for Space Drop. Try the [ZIP version](https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop-Windows.zip) instead: right-click it, choose **Extract All**, then open **Space Drop** in the extracted folder.
 4. When Windows Firewall asks, allow Space Drop on the network you use. Otherwise phones cannot reach the laptop.
 
 ## Privacy
@@ -58,7 +58,7 @@ Both devices need Space Drop.
 
 ## Check your download
 
-The fingerprints (SHA-256) of both files are in the notes of each [release](https://github.com/Robin-R-G/Space-Drop/releases). In PowerShell:
+The fingerprints (SHA-256) of all files are in the notes of each [release](https://github.com/Robin-R-G/Space-Drop/releases). In PowerShell:
 
 ```powershell
 Get-FileHash .\Space-Drop.apk

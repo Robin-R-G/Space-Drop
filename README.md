@@ -16,11 +16,12 @@
   <img src="images/3-question.jpg" width="180" alt="A preview, and the choice to accept or decline">
 </p>
 
-> **This is a test version (0.9).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
+> **This is a test version (0.9.1).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
 
 ## What it does
 
 - **Hold them together.** Choose photos, videos or files, then hold the devices close or tap a name. White light runs down both screens.
+- **Share from anywhere.** Pick photos or files in your gallery, file manager or another app, tap **Share**, then **Space Drop**. The first time it may be behind **More**.
 - **Only the sender opens the app.** On the other phone, a preview comes up by itself, with *Accept* and *Decline*. Nothing is received before *Accept*.
 - **Phone and laptop, both ways.** Pair once. From then on, new photos go to the laptop by themselves; a switch on the home screen turns that off.
 - **Carries on** where it stopped when the connection drops.

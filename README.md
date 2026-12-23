@@ -2,7 +2,7 @@
 
 <h1 align="center">Space Drop</h1>
 
-<p align="center">Hold two devices close and the file goes across.<br>Android phones and Windows laptops. No cloud, no account, no ads.</p>
+<p align="center">Something like AirDrop, for Android phones and Windows laptops.<br>Hold two devices close and the file goes across. No cloud, no account, no ads.</p>
 
 <p align="center">
   <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop.apk"><strong>Download for Android</strong></a>
@@ -14,15 +14,15 @@
 
 <p align="center">
   <img src="images/1-home.jpg" width="180" alt="Home screen: choose photos, take one, or pick files">
-  <img src="images/2-light.jpg" width="180" alt="White light when two devices meet">
+  <img src="images/2-light.jpg" width="180" alt="White light when a photo arrives">
   <img src="images/3-question.jpg" width="180" alt="A preview, and the choice to accept or decline">
 </p>
 
-> **This is a test version (0.9.2).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
+> **This is a test version (0.9.3).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
 
 ## What it does
 
-- **Hold them together.** Choose photos, videos or files, then hold the devices close or tap a name. White light runs down both screens.
+- **Hold them together.** Choose photos, videos or files, then hold the devices close or tap a name. A burst of soft white light runs over both screens as the files go across, and each side has its own sound.
 - **Share from anywhere.** Pick photos or files in your gallery, file manager or another app, tap **Share**, then **Space Drop**. The first time it may be behind **More**.
 - **Only the sender opens the app.** On the other phone, a preview comes up by itself, with *Accept* and *Decline*. Nothing is received before *Accept*.
 - **Phone and laptop, both ways.** Pair once. From then on, new photos go to the laptop by themselves; a switch on the home screen turns that off.
@@ -67,4 +67,4 @@ The fingerprints (SHA-256) of all files are in the notes of each [release](https
 Get-FileHash .\Space-Drop.apk
 ```
 
-Space Drop is an independent project and not connected to Apple or AirDrop.
+Space Drop is an independent project and not made by or connected to Apple. AirDrop is a trademark of Apple Inc.

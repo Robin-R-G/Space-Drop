@@ -18,7 +18,7 @@
   <img src="images/3-question.jpg" width="180" alt="A preview, and the choice to accept or decline">
 </p>
 
-> **This is a test version (0.9.3).** Sharing on the same Wi-Fi works well in tests with one Samsung phone and one Windows 11 laptop. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been tried between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
+> **This is a test version (0.9.4).** Sharing on the same Wi-Fi works in tests between a Samsung phone and a Windows 11 laptop, and from the Samsung to a Redmi phone. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been confirmed between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
 
 ## What it does
 
@@ -43,6 +43,9 @@ Both devices need Space Drop.
 1. Open this page on the phone and tap **Download for Android**.
 2. Open the file. Android asks once whether your browser may install apps: allow it, then go back and tap **Install**.
 3. Open Space Drop. It asks for its permissions one at a time and says what each is for.
+4. To share between two phones, turn on Wi-Fi and Bluetooth on both.
+
+**Updating from 0.9.3 or older?** Turn Bluetooth off and on once afterwards. Older versions could block their own Bluetooth signal, and then other phones could not find yours.
 
 ## Install on Windows
 

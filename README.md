@@ -2,7 +2,7 @@
 
 <h1 align="center">Space Drop</h1>
 
-<p align="center">Something like AirDrop, for Android phones and Windows laptops.<br>Hold two devices close and the file goes across. No cloud, no account, no ads.</p>
+<p align="center"><strong>Inspired by AirDrop. Made for Android and Windows.</strong><br>Hold two devices together, and your photo glides across in its original quality.<br>Free. No cable, no cloud, no account, no ads.</p>
 
 <p align="center">
   <a href="https://github.com/Robin-R-G/Space-Drop/releases/latest/download/Space-Drop.apk"><strong>Download for Android</strong></a>
@@ -18,7 +18,7 @@
   <img src="images/3-question.jpg" width="180" alt="A preview, and the choice to accept or decline">
 </p>
 
-> **This is a test version (0.9.4).** Sharing on the same Wi-Fi works in tests between a Samsung phone and a Windows 11 laptop, and from the Samsung to a Redmi phone. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been confirmed between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
+> **This is a test version (0.10.0).** Sharing on the same Wi-Fi works in tests between a Samsung phone and a Windows 11 laptop, and from the Samsung to a Redmi phone. Sharing between two phones that are *not* on the same Wi-Fi is new and has not been confirmed between two real phones yet. Please [say what happened](https://github.com/Robin-R-G/Space-Drop/issues) if something does not work.
 
 ## What it does
 
@@ -70,4 +70,4 @@ The fingerprints (SHA-256) of all files are in the notes of each [release](https
 Get-FileHash .\Space-Drop.apk
 ```
 
-Space Drop is an independent project and not made by or connected to Apple. AirDrop is a trademark of Apple Inc.
+Space Drop is inspired by the ease of AirDrop and built from scratch. It is an independent project, not made by, connected to or approved by Apple, and it does not work with AirDrop itself. AirDrop is a trademark of Apple Inc.
